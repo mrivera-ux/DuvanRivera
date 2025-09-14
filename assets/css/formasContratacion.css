@@ -1,0 +1,67 @@
+
+#formas .price-card {
+  position: relative;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  border: 1px solid rgba(37,107,182,0.08);
+  box-shadow: 0 8px 22px rgba(37,107,182,0.08), 0 4px 10px rgba(0,0,0,0.06);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  min-height: 260px;
+  padding: 22px;
+  text-align: center;
+  color: #333 !important;
+  overflow: hidden;
+}
+
+/* 🔵 Efecto hover con sombra y brillo azul */
+#formas .price-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0,191,255,0.6), 
+              0 0 45px rgba(0,191,255,0.4),
+              0 8px 25px rgba(0,0,0,0.1);
+}
+
+#formas .price-card-title {
+  color: #256bb6 !important;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-size: 1.12rem;
+}
+
+#formas .price-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 14px 0;
+}
+
+#formas .price-card ul li {
+  font-size: 0.95rem;
+  color: #040404;
+  margin-bottom: 6px;
+}
+
+#formas .price-card .btn {
+  border-radius: 8px;
+  font-weight: 600;
+  background: #0d4077 !important;
+  color: #fff !important;
+  border: none !important;
+  padding: 9px 12px;
+  box-shadow: 0 8px 20px rgba(37,107,182,0.12);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+#formas .price-card .btn:hover {
+  background: #0d4c91 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(37,107,182,0.18);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #formas .price-card {
+    margin-bottom: 15px;
+    min-height: auto;
+    padding: 18px;
+  }
+}

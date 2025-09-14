@@ -1,0 +1,45 @@
+/* Tarjetas de Mis Servicios */
+#service .card {
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: auto;              /* antes estaba 100%, ahora se ajusta */
+  min-height: 260px;         /* asegura proporción */
+  padding: 10px;
+}
+
+#service .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px rgba(0,191,255,0.7), 
+              0 0 35px rgba(0,191,255,0.5);
+}
+
+/* Títulos de cada tarjeta */
+#service .card-body h5 {
+  color: #256bb6;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+
+/* Iconos */
+#service .card-header {
+  border-bottom: none;
+  margin-bottom: 6px;
+}
+
+/* Texto */
+#service .card-body p {
+  font-size: 0.9rem;
+  color: #0a0a0a;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #service .card {
+    margin-bottom: 15px;
+    min-height: auto;
+  }
+}
